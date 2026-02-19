@@ -1,0 +1,29 @@
+homeassistant:
+  name: EchoClaw
+  unit_system: us_customary
+  currency: USD
+  country: US
+  time_zone: America/Chicago
+  latitude: 33.5892
+  longitude: -101.8596
+  elevation: 993
+
+http:
+  use_x_forwarded_for: true
+  trusted_proxies:
+    - 127.0.0.1
+    - "::1"
+    - 172.16.0.0/12
+    - 192.168.0.0/16
+    - 10.0.0.0/8
+
+default_config:
+
+tts:
+  - platform: google_translate
+
+logger:
+  default: info
+  logs:
+    homeassistant.components.conversation: debug
+    homeassistant.components.wyoming: debug
